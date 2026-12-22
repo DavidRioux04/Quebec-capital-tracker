@@ -39,6 +39,7 @@
   "https://energir.com/fr/a-propos/medias/nouvelles/placement-privé-dobligations-de-première-hypothèque-série-2024",
   "https://energir.com/fr/a-propos/medias/nouvelles/placements-de-titres-de-participation-par-voie-de-placement-prive/",
   "https://energir.com/fr/energir-vadimap-annoncent-partenariat-strategique-simplifier-decarbonation-batiments",
+  "https://nouvelles.hydroquebec.com/nouvelles/communiques/bas-saint-laurent/hydro-quebec-alliance-energie-innergex-officialisent-partenariat-developpement-eolien-zone-wocawson.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/bas-saint-laurent/zone-wocawson-nouvelle-etape-developpement-eolien-partenariat-quebec.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/gaspesie-iles-de-la-madeleine/hydro-quebec-accorde-1-million-de-dollars-en-soutien-universite-du-quebec-a-rimouski.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/mauricie/partenariat-de-recherche-avec-polytechnique-montreal-fpinnovations-hydro-quebec-et-les-alcools-speciaux-greenfield-inc-pour-un-projet-de-valorisation-novateur-lie-au-bioraffinage-forestier.html",
@@ -82,12 +83,14 @@
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/fondation-hydro-quebec-pour-lenvironnement-financement-de-16-projets-en-faveur-des-milieux-naturels.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/futur-centre-de-donnees-informatiques-a-beauharnois.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-accueillera-le-sommet-du-partenariat-mondial-pour-electricite-durable-en-2017.html",
+  "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-annonce-premiere-emission-obligations-vertes-marche-canadien.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-confirme-son-engagement-a-reduire-les-emissions-de-ges-aux-iles-de-la-madeleine.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-360-pourcent-echeant-1er-septembre-2033-marche-canadien.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-360-pourcent-echeant-1er-septembre-2033-marche-canadien0.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-360-pourcent-echeant-1er-septembre-2033-marche-canadien1.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-360pourcent-echeant-septembre-2033-marche-canadien.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-490-pourcent-echeant-fevrier-2067-marche-canadien.html",
+  "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-490-pourcent-echeant-fevrier-2067-marche-canadien0.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-de-billets-a-moyen-terme-2-00-echeant-le-1-septembre-2028-sur-le-marche-canadien-1790.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-de-billets-a-moyen-terme-2-00-echeant-le-1-septembre-2028-sur-le-marche-canadien-1818.html",
   "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-de-billets-a-moyen-terme-2-00-echeant-le-1-septembre-2028-sur-le-marche-canadien-1859.html",
@@ -211,6 +214,7 @@
   "https://novacapcorp.com/fr/news/novacap-conclut-la-premiere-grande-transaction-de-placement-prive-par-vehicule-de-continuation-au-canada/",
   "https://novacapcorp.com/fr/news/novacap-et-h5-data-centers-lancent-les-centres-de-donnees-hyscaleix-et-annoncent-lacquisition-du-portefeuille-de-centres-de-colocation-de-365-data-centers/",
   "https://novacapcorp.com/fr/news/novacap-partenariat-consilium-assurance/",
+  "https://novacapcorp.com/fr/news/novacap-soutient-la-prochaine-phase-de-croissance-de-lgi-solutions-sante-avec-lacquisition-de-qhr-technologies-elargissant-sa-presence-dans-lensemble-du-continuum-de-soins-au-canada/",
   "https://novacapcorp.com/fr/news/plusgrade-chef-de-file-des-revenus-accessoires-finalise-lacquisition-de-la-plateforme-transactionnelle-de-fidelisation-points-pour-un-montant-de-385-m-us/",
   "https://novacapcorp.com/fr/news/previan-acquiert-sensor-networks/",
   "https://novacapcorp.com/fr/news/revau-fait-lacquisition-de-fba-solutions-une-alliance-pour-lexcellence/",
@@ -227,5 +231,6 @@
   "https://www.lacaisse.com/fr/actualites/communiques/caisse-beedie-lancent-partenariat-dinvestissement-immobilier-industriel",
   "https://www.lacaisse.com/fr/actualites/communiques/cinven-caisse-annoncent-lacquisition-conjointe-doptio-plateforme-premier",
   "https://www.lacaisse.com/fr/actualites/communiques/macquarie-asset-management-conclut-partenariat-caisse-soutenir-croissance",
-  "https://www.lacaisse.com/fr/actualites/communiques/nesto-obtient-302-millions-dollars-financement-serie-e-afin-daccelerer"
+  "https://www.lacaisse.com/fr/actualites/communiques/nesto-obtient-302-millions-dollars-financement-serie-e-afin-daccelerer",
+  "https://www.lacaisse.com/fr/actualites/communiques/qic-conclut-vente-participation-renewa-caisse"
 ]
