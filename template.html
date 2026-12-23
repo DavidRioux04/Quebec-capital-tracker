@@ -1,338 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quebec Capital Tracker — Energy, infrastructure and out-of-province capital</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quebec Capital Tracker</title>
+<meta name="claude:search" content="Quebec Capital Tracker: a sourced database of infrastructure, private credit and private equity transactions in Quebec. Full-screen photos of a dam, a wind farm, power lines and Montreal lead into a capital flow map, a deal timeline, a yield chart, a debt sizing tool, an LBO model and a searchable deal table. Deal tracker, market map, league table.">
+<meta name="description" content="41 Quebec transactions across infrastructure, private credit and private equity, read at the source, often in French, and published in structured English.">
+<meta property="og:title" content="Quebec Capital Tracker"><meta property="og:type" content="website">
+<meta property="og:description" content="Who owns, lends to and buys Quebec. Every figure sourced.">
+<meta property="og:url" content="https://davidrioux04.github.io/Quebec-capital-tracker/">
+<meta property="og:image" content="https://davidrioux04.github.io/Quebec-capital-tracker/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
-:root{
-  --ink:#0C1B22;--slate:#22333D;--paper:#E9ECEE;--surface:#FFFFFF;
-  --hydro:#0A5C7A;--amber:#B8701A;--rule:#C6CFD4;--muted:#64757F;
-  --display:'Archivo',system-ui,sans-serif;--body:'Source Serif 4',Georgia,serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+:root{color-scheme:light;--ink:#14202b;--mute:#54626f;--line:#d9dfe4;--infra:#0b5f8a;--credit:#c4472b;--equity:#c98a00;--bg:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}h1{font-size:clamp(38px,5.6vw,68px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+p{max-width:66ch;text-wrap:pretty}a{color:inherit}small,.s{font-size:14.5px;color:var(--mute);line-height:1.45}
+.w{max-width:1200px;margin:auto;padding:0 max(4vw,18px)}section>.w{padding-block:clamp(48px,6vw,88px)}
+button,.btn,select,input{font:600 15px/1.2 "Schibsted Grotesk",sans-serif}button,.btn{min-height:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:hover,.btn:hover{border-color:var(--ink)}button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}:focus-visible{outline:3px solid #2f8fff;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}svg{display:block;width:100%;overflow:visible}svg text{font-family:"Schibsted Grotesk",sans-serif;font-size:13.5px;fill:var(--ink)}svg .m{fill:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.head{display:grid;gap:12px;margin-bottom:30px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
 
-header.mast{border-bottom:1px solid var(--rule);background:var(--surface);position:sticky;top:0;z-index:20}
-.mast-in{display:flex;justify-content:space-between;align-items:center;padding:15px 0;gap:24px;flex-wrap:wrap}
-.brand{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
-.brand span{color:var(--hydro)}
-.brand .stamp{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-transform:none;font-weight:400;margin-top:3px}
-nav.top{display:flex;gap:22px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-nav.top a{color:var(--muted);text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent;cursor:pointer}
-nav.top a:hover,nav.top a:focus-visible{color:var(--hydro);border-bottom-color:var(--hydro)}
-nav.top a.on{color:var(--ink);border-bottom-color:var(--hydro)}
-
-.hero{background:var(--surface);border-bottom:1px solid var(--rule);padding:72px 0 64px}
-.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--hydro);margin-bottom:26px}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,5.6vw,4.05rem);line-height:1.03;letter-spacing:-.025em;margin:0 0 30px;max-width:16ch}
-h1 em{font-style:normal;color:var(--hydro)}
-.lede{max-width:60ch;font-size:19.5px;color:var(--slate)}
-.lede + .lede{margin-top:16px}
-.prov{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--hydro);background:rgba(10,92,122,.07);border:1px solid rgba(10,92,122,.22);padding:1px 6px;border-radius:2px;white-space:nowrap;vertical-align:2px}
-.prov::before{content:"";width:5px;height:5px;background:var(--hydro);border-radius:50%;flex:none}
-
-.stat-strip{display:flex;flex-wrap:wrap;margin-top:52px;border-top:1px solid var(--rule)}
-.stat{flex:1 1 190px;padding:20px 22px 20px 0;border-right:1px solid var(--rule)}
-.stat:last-child{border-right:0}
-.stat .n{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:-.02em;line-height:1}
-.stat .l{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:9px}
-
-section{padding:66px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
-.sec-head{display:flex;gap:18px;align-items:baseline;margin-bottom:12px}
-.docket{font-family:var(--mono);font-size:11.5px;color:var(--hydro);letter-spacing:.06em;flex:none;padding-top:4px}
-h2{font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.7vw,2.05rem);letter-spacing:-.02em;margin:0}
-.sec-note{max-width:66ch;color:var(--slate);margin:0 0 30px 0}
-
-.filters{display:flex;gap:26px;flex-wrap:wrap;margin-bottom:18px}
-.fgroup{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.flabel{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:2px}
-.chip{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;background:transparent;border:1px solid var(--rule);color:var(--muted);padding:6px 12px;border-radius:2px;cursor:pointer;transition:.14s}
-.chip:hover{border-color:var(--hydro);color:var(--hydro)}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.chip:focus-visible{outline:2px solid var(--hydro);outline-offset:2px}
-.count{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-bottom:12px}
-
-.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--rule)}
-table{width:100%;border-collapse:collapse;min-width:1040px}
-thead th{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:500;padding:13px 14px;border-bottom:1px solid var(--rule);white-space:nowrap;background:var(--surface)}
-tbody td{padding:15px 14px;border-bottom:1px solid var(--rule);vertical-align:top;font-size:15px}
-tbody tr:last-child td{border-bottom:0}
-tbody tr:hover{background:#F6F8F9}
-.asset{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:-.005em}
-.sub{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px;letter-spacing:.02em}
-.num{font-family:var(--mono);font-size:13.5px;white-space:nowrap}
-.empty{padding:34px 16px;font-family:var(--mono);font-size:13px;color:var(--muted);text-align:center}
-
-.flag{font-family:var(--mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;padding:2px 6px;border-radius:2px;white-space:nowrap;display:inline-block}
-.f-disc{background:rgba(10,92,122,.1);color:var(--hydro)}
-.f-est{background:rgba(184,112,26,.13);color:var(--amber)}
-.f-conf{background:rgba(100,117,127,.14);color:var(--muted)}
-.src{font-family:var(--mono);font-size:10px;color:var(--hydro);text-decoration:none;border-bottom:1px solid rgba(10,92,122,.35)}
-.src:hover{border-bottom-color:var(--hydro)}
-.src.none{color:var(--muted);border:0}
-.f-unv{background:rgba(184,112,26,.2);color:#8A5312;font-weight:500}
-.sect{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:2px;white-space:nowrap;background:rgba(100,117,127,.1);color:var(--slate)}
-.s-energy{background:rgba(10,92,122,.1);color:var(--hydro)}
-.s-digital{background:rgba(184,112,26,.12);color:#8A5312}
-.origin{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-.o-qc{color:var(--hydro)}.o-roc{color:var(--slate)}.o-us{color:var(--amber)}
-
-.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));border:1px solid var(--rule);background:var(--surface)}
-.pcard{padding:26px 24px;border-right:1px solid var(--rule)}
-.pcard:last-child{border-right:0}
-.pcard h3{font-family:var(--display);font-weight:600;font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
-.pcard .mw{font-family:var(--display);font-weight:700;font-size:29px;color:var(--amber);letter-spacing:-.02em;line-height:1;margin:14px 0 4px}
-.pcard p{font-size:14.5px;color:var(--slate);margin:10px 0 0}
-.pcard .date{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
-
-.log{background:var(--surface);border:1px solid var(--rule)}
-.logrow{display:flex;gap:20px;padding:16px 20px;border-bottom:1px solid var(--rule);align-items:baseline}
-.logrow:last-child{border-bottom:0}
-.logdate{font-family:var(--mono);font-size:11.5px;color:var(--muted);flex:none;width:96px;letter-spacing:.03em}
-.logkind{font-family:var(--mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;flex:none;width:82px;color:var(--hydro)}
-.logtext{font-size:15px;color:var(--slate)}
-.logtext b{font-family:var(--display);font-weight:600;color:var(--ink)}
-
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:38px}
-.cols h3{font-family:var(--display);font-weight:600;font-size:15px;margin:0 0 10px}
-.cols p{font-size:15.5px;color:var(--slate);margin:0 0 14px}
-ul.src{list-style:none;padding:0;margin:0;font-family:var(--mono);font-size:12.5px;line-height:2}
-ul.src li{color:var(--slate);border-bottom:1px dotted var(--rule);padding:3px 0}
-ul.src li span{color:var(--muted)}
-
-.note{background:var(--surface);border:1px solid var(--rule);border-left:3px solid var(--hydro);padding:30px 32px;max-width:74ch}
-.note .meta{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.note h3{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.015em;margin:0 0 16px;max-width:24ch}
-.note p{margin:0 0 15px;color:var(--slate)}
-.note p:last-child{margin-bottom:0}
-
-footer{padding:44px 0 58px;font-family:var(--mono);font-size:11.5px;color:var(--muted);line-height:1.9}
-footer strong{color:var(--slate);font-weight:500}
-@media(max-width:720px){
-  .stat{border-right:0;border-bottom:1px solid var(--rule);flex-basis:100%}
-  .pcard{border-right:0;border-bottom:1px solid var(--rule)}
-  .pcard:last-child{border-bottom:0}
-  .sec-head{flex-direction:column;gap:4px}
-  header.mast{position:static}
-  .logrow{flex-wrap:wrap;gap:8px}
-}
+<style>
+#top{position:fixed;inset:0 0 auto;z-index:9;color:#fff;transition:background .3s,color .3s}#top.on{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+#top .w{display:flex;align-items:center;gap:22px;height:60px}#top b{flex:none;font-weight:800;margin-right:auto;white-space:nowrap}#top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}#top nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:12px 9px;white-space:nowrap}#top nav a:hover{text-decoration:underline}
+#film{height:420vh;position:relative;background:#1a2430}#pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#1a2430}.ph{position:absolute;inset:0;background-size:cover;opacity:0;transition:opacity .9s;transform:scale(var(--z,1.04));will-change:transform,opacity}.ph.on{opacity:1}
+#pin::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0c1524a0,#0c152400 130px),linear-gradient(90deg,#0c1524e6,#0c1524a6 40%,#0c152400 68%);pointer-events:none}
+.pan{position:absolute;inset:0;z-index:2;color:#fff;display:flex;align-items:center;opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}.pan.on{opacity:1;visibility:visible}.pan .w{width:100%;margin:0 auto}.pan .in{max-width:520px;display:grid;gap:18px}.pan p{font-size:19px;line-height:1.5}
+.pan ul{list-style:none;margin:0;padding:0;border-top:1px solid #fff6}.pan li button{width:100%;background:none;border:0;border-bottom:1px solid #fff6;border-radius:0;color:#fff;padding:12px 0;justify-content:space-between;gap:14px;text-align:left}.pan li b{white-space:nowrap}
+.pan .btn{background:#fff;border-color:#fff;color:var(--ink)}#cr{position:absolute;z-index:3;right:max(4vw,18px);bottom:14px;color:#fff;font-size:13px!important;max-width:60vw;text-align:right;text-shadow:0 1px 4px #000}.by{font-size:15px!important}
+@media(max-width:720px){#pl{background-position:32% 50%!important}#top b{font-size:15px}#top .w{gap:10px}#pin::after{background:linear-gradient(180deg,#0c1524a0,#0c152400 110px),linear-gradient(0deg,#0c1524f2 20%,#0c1524a8 55%,#0c152400 78%)}.pan{align-items:flex-end;padding-bottom:76px}.pan p{font-size:16.5px}.pan .in{gap:13px}}
 </style>
-</head>
-<body>
+<header id="top"><div class="w"><b>Quebec Capital Tracker</b><nav aria-label="Sections"><a href="#map">Map</a><a href="#infra">Infrastructure</a><a href="#credit">Credit</a><a href="#equity">Equity</a><a href="#deals">Deals</a><a href="#method">Method</a></nav></div></header>
+<main>
+<div id="film"><div id="pin"><div class="ph on" style="background-image:url(assets/dam.jpg);background-position:62% 60%" role="img" aria-label="Aerial photo of the Daniel-Johnson dam at Manic-5"></div><div class="ph" style="background-image:url(assets/wind.jpg);background-position:58% 60%"></div><div class="ph" id="pl" style="background-image:url(assets/line.jpg);background-position:70% 60%"></div><div class="ph" style="background-image:url(assets/city.jpg);background-position:72% 30%"></div>
+<div class="pan on"><div class="w"><div class="in"><h1>Who owns, lends to and buys Quebec</h1><p id="lede"></p><p class="by">Built by David Rioux, second-year student at Université Laval.</p><div class="row"><a class="btn" href="#deals">See every transaction</a></div></div></div></div>
+<div class="pan" data-l="infra"><div class="w"><div class="in"><h2>Infrastructure</h2><p>Wind farms, toll roads, towers and data centres. The question here is who ends up owning them.</p><ul></ul><div class="row"><a class="btn" href="#infra">Go to infrastructure</a></div></div></div></div>
+<div class="pan" data-l="credit"><div class="w"><div class="in"><h2>Private credit</h2><p>Project loans, subordinated debt and private placements, priced against the rated bonds that set the benchmark.</p><ul></ul><div class="row"><a class="btn" href="#credit">Go to credit</a></div></div></div></div>
+<div class="pan" data-l="equity"><div class="w"><div class="in"><h2>Private equity</h2><p>Buyouts, growth rounds and add-ons in the companies headquartered here.</p><ul></ul><div class="row"><a class="btn" href="#equity">Go to private equity</a></div></div></div></div>
+<p id="cr"></p></div></div>
 
-<header class="mast">
-  <div class="wrap mast-in">
-    <div class="brand">Quebec <span>Capital Tracker</span><span class="stamp">{{STAMP}}</span></div>
-    <nav class="top" id="nav">
-      <a data-go="deals">Transactions</a>
-      <a data-go="pipeline">Pipeline</a>
-      <a data-go="changes">Changes</a>
-      <a data-go="method">Method</a>
-      <a data-go="notes">Notes</a>
-    </nav>
-  </div>
-</header>
+<style>
+#flow{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:32px;align-items:start}#flist{border-top:3px solid var(--ink);padding-top:12px}#flist ul{list-style:none;padding:0;margin:10px 0 0;max-height:440px;overflow:auto}#flist li button{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 4px;text-align:left;justify-content:space-between;gap:10px}#flist li span:last-child{white-space:nowrap;color:var(--mute);font-weight:500}
+.nd{cursor:pointer}.nd:hover text{text-decoration:underline}.lk{transition:opacity .25s}@media(max-width:820px){#flow{grid-template-columns:minmax(0,1fr)}}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14.5px;margin-top:14px}.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.bub{cursor:pointer;transition:opacity .2s}.bub:hover{opacity:.75}
+</style>
+<section id="map"><div class="w"><div class="head"><h2 id="mapt"></h2><p>Each band is a count of transactions, from the capital provider to the desk it lands on. A deal with two providers counts once for each. Select a name to see its deals.</p></div>
+<div id="flow"><svg id="sank" role="group" aria-label="Flow of transactions from capital providers to desks to sectors"></svg><div id="flist" aria-live="polite"></div></div>
+<div class="head" style="margin:clamp(48px,6vw,80px) 0 18px"><h2>Four years of deals, sized by value</h2><p>Only transactions with a disclosed value appear. The vertical scale is logarithmic, and US dollar deals are plotted at face value without conversion.</p></div>
+<svg id="time" role="group" aria-label="Timeline of transactions by date and value"></svg><div class="key"><span><i style="background:var(--infra)"></i>Infrastructure</span><span><i style="background:var(--credit)"></i>Credit</span><span><i style="background:var(--equity)"></i>Private equity</span></div></div></section>
 
-<div class="hero">
-  <div class="wrap">
-    <div class="eyebrow">Deal-level intelligence · v0.1</div>
-    <h1>Who gets to own <em>Quebec</em> infrastructure.</h1>
-    <p class="lede">Quebec is building the largest energy expansion in its history, and its mid-market is changing hands. Most of the record sits in French: Régie de l'énergie dockets, Hydro-Québec tender results, provincial decrees. Almost no one on Bay Street or in New York reads it.</p>
-    <p class="lede">This tracker reads those filings and publishes them in structured English. Every figure carries its source and a confidence flag <span class="prov">R-4227-2023</span>. Where a number is sealed, it says so rather than estimating.</p>
-    <div class="stat-strip">
-      <div class="stat"><div class="n">10,000 MW</div><div class="l">Wind targeted by 2035</div></div>
-      <div class="stat"><div class="n">1,550 MW</div><div class="l">Awarded, A/O 2023-01</div></div>
-      <div class="stat"><div class="n">7.8¢</div><div class="l">Avg. bid, per kWh, 2023 CAD</div></div>
-      <div class="stat"><div class="n">{{N_DEALS}}</div><div class="l">Transactions · {{N_DISCLOSED}} fully disclosed</div></div>
-    </div>
-  </div>
-</div>
+<style>
+.desk .band{color:#fff}.desk .band .w{padding-block:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 60px;align-items:end}.desk .band p{font-size:18px}#infra .band{background:var(--infra)}#credit .band{background:#a83a22}#equity .band{background:#f2b632;color:var(--ink)}
+.fig{white-space:nowrap;font-size:clamp(46px,6.6vw,84px);font-weight:800;letter-spacing:-.04em;line-height:.95}.fig+p{margin-top:8px;font-size:16px!important}
+@media(max-width:820px){.desk .band .w{grid-template-columns:minmax(0,1fr)}}
+.pipe{display:grid;gap:0;border-top:1px solid var(--line)}.pipe details{border-bottom:1px solid var(--line)}.pipe summary{cursor:pointer;list-style:none;padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}.pipe summary::-webkit-details-marker{display:none}.pipe summary b:last-of-type{white-space:nowrap}.pipe .bar{grid-column:1/-1;height:10px;background:#e8eef2;border-radius:3px;overflow:hidden}.pipe .bar i{display:block;height:100%;background:var(--infra)}.pipe .bar i+i{background:#8fbbd1}.pipe .bar{display:flex}.pipe summary small{grid-column:1/-1}.pipe details p{padding-bottom:16px;font-size:16px}
+</style>
+<section class="desk" id="infra"><div class="band"><div class="w"><div class="head" style="margin:0"><h2>La Caisse keeps moving from partner to owner</h2><p>It already held stakes in the A25, Boralex and Innergex before it bought more of each. At Bell's towers it stopped just short of control.</p></div><div><div class="fig">50 → 100%</div><p>La Caisse's stake in the A25 toll concession after Transurban's exit, June 2026</p></div></div></div>
+<div class="w"><div class="two"><div><h3>La Caisse's ownership, before and after</h3><svg id="stake" style="margin-top:14px" role="img" aria-label="Stakes before and after: A25 50 to 100 percent, Boralex about 15 to 30 percent, Bell towers 0 to 49.9 percent"></svg><p class="s" style="margin-top:14px">Innergex is left off because the final split is not public. La Caisse took it private at a C$10.0B enterprise value, then syndicated up to 20% of its investment.</p><h3 style="margin-top:36px">Largest disclosed deals</h3><div class="lend" id="infs"></div></div>
+<div><h3>What still needs financing</h3><p class="s" style="margin:4px 0 14px">Capacity in megawatts. Open a line for its status.</p><div class="pipe" id="pipe"></div></div></div></div></section>
 
-<section id="deals">
-  <div class="wrap">
-    <div class="sec-head"><div class="docket">01</div><h2>Transactions</h2></div>
-    <p class="sec-note">Control and recapitalization transactions in Quebec energy, digital infrastructure and mid-market assets. Deal values are enterprise value where the parties disclosed one. Nothing here is estimated.</p>
+<style>
+#wl{border-top:1px solid var(--line);margin-top:14px}#wl button{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:13px 0;display:grid;grid-template-columns:minmax(0,1.3fr) 86px 78px minmax(0,2.2fr);gap:6px 18px;text-align:left}#wl button:hover b:first-child{text-decoration:underline}#wl em{font-style:normal;font-weight:500;color:var(--mute)}#wl i{display:inline-block;font-style:normal;font-weight:600;padding:3px 10px;border-radius:99px;margin:0 6px 4px 0;background:#f1e6e2}#wl i.d{background:var(--credit);color:#fff}@media(max-width:720px){#wl button{grid-template-columns:minmax(0,1fr) auto auto}#wl button span{grid-column:1/-1}}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px);background:#f4f1ee;padding:clamp(20px,3.4vw,40px);border-radius:10px;margin-top:clamp(40px,5vw,64px)}#equity .tool{background:#fbf3df}.ctl{display:grid;gap:14px;align-content:start}.ctl label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;font-weight:600;font-size:15.5px}.ctl input{grid-column:1/-1;width:100%;height:32px;accent-color:var(--ink)}
+.out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}.out b{display:block;font-size:clamp(22px,3.2vw,38px);line-height:1.1;letter-spacing:-.03em;font-weight:800}.out span{font-size:14.5px}@media(max-width:820px){.tool{grid-template-columns:minmax(0,1fr)}}
+.say{margin-top:14px;font-weight:600}.lend{display:grid;gap:12px;margin-top:16px}.lend button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;border:0;padding:0;text-align:left;min-height:44px;font-weight:500}.lend button:hover b{text-decoration:underline}.lend i{grid-column:1/-1;height:14px;background:var(--credit);border-radius:3px;display:block}.lend .us i{background:#e3a392}
+</style>
+<section class="desk" id="credit"><div class="band"><div class="w"><div class="head" style="margin:0"><h2>Desjardins is in every Quebec wind loan on this list</h2><p>Seven project loans since 2023, and Desjardins is a lender in all of them. In six it is the lead, the agent or the only lender. It is a short list, so read it as a pattern and not as the whole market.</p></div><div><div class="fig">7 of 7</div><p>wind financings with Desjardins in the lending group, September 2023 to August 2026</p></div></div></div>
+<div class="w"><h3>Who lent to each wind farm</h3><p class="s">Newest first. The PPAW 1 figure includes sponsor equity.</p><div id="wl"></div><div class="two" style="margin-top:clamp(40px,5vw,64px)"><div><h3>What borrowers paid, by term</h3><svg id="curve" style="margin-top:14px" role="group" aria-label="Coupon or yield against years to maturity"></svg><p class="s" style="margin-top:12px">Yields for Hydro-Québec, coupons for the others. Issue dates run from May 2025 to December 2026, so part of each gap is timing. Over ten years Boralex pays about 112 basis points more than Hydro-Québec. Over five, Fiera's subordinated debenture pays about 290 more than Boralex's rated notes.</p></div>
+<div><h3>Largest private loans and placements</h3><p class="s">Face value. The lighter bars are in US dollars.</p><div class="lend" id="lend"></div></div></div>
+<div class="tool"><form class="ctl" id="dt"><h3>How much debt can a project carry?</h3><p class="s">A lender starts from cash flow and works back. This is a teaching model with made-up inputs, not a deal.</p>
+<label for="cf">Cash flow available for debt<output></output><input id="cf" type="range" min="5" max="60" step="1" value="20" data-u="C$|M a year"></label><label for="ds">Coverage the lender requires (DSCR)<output></output><input id="ds" type="range" min="1.1" max="2" step=".05" value="1.35" data-u="|×"></label><label for="ir">Interest rate<output></output><input id="ir" type="range" min="3" max="10" step=".25" value="5.5" data-u="|%"></label><label for="tn">Term<output></output><input id="tn" type="range" min="5" max="30" step="1" value="18" data-u="| years"></label><label for="sh">Stress: cash flow falls by<output></output><input id="sh" type="range" min="0" max="50" step="1" value="15" data-u="|%"></label></form>
+<div><div class="out" id="do" aria-live="polite"></div><svg id="dc" role="img" aria-label="Yearly interest and principal against cash flow"></svg><p class="say" id="dw"></p></div></div></div></section>
 
-    <div class="filters">
-      <div class="fgroup" role="group" aria-label="Filter by acquirer origin">
-        <span class="flabel">Origin</span>
-        <button class="chip" data-g="o" data-v="all" aria-pressed="true">All</button>
-        <button class="chip" data-g="o" data-v="qc" aria-pressed="false">Quebec</button>
-        <button class="chip" data-g="o" data-v="roc" aria-pressed="false">Rest of Canada</button>
-        <button class="chip" data-g="o" data-v="us" aria-pressed="false">US</button>
-      </div>
-      <div class="fgroup" role="group" aria-label="Filter by sector">
-        <span class="flabel">Sector</span>
-        <button class="chip" data-g="s" data-v="all" aria-pressed="true">All</button>
-        <button class="chip" data-g="s" data-v="energy" aria-pressed="false">Energy</button>
-        <button class="chip" data-g="s" data-v="digital" aria-pressed="false">Digital infra</button>
-        <button class="chip" data-g="s" data-v="transport" aria-pressed="false">Transport</button>
-        <button class="chip" data-g="s" data-v="midmkt" aria-pressed="false">Mid-market</button>
-      </div>
-      <div class="fgroup" role="group" aria-label="Filter by period">
-        <span class="flabel">Period</span>
-        <button class="chip" data-g="p" data-v="all" aria-pressed="true">All</button>
-        {{YEAR_CHIPS}}
-      </div>
-    </div>
-    <div class="count" id="count"></div>
+<section class="desk" id="equity"><div class="band"><div class="w"><div class="head" style="margin:0"><h2>Taking a Quebec company private costs 28% to 61% over market</h2><p>Five listed companies left the exchange in this dataset. In four of them, a Quebec institution or the existing management stayed in as an owner.</p></div><div><div class="fig">C$14.0B</div><p>GardaWorld at closing in March 2025, with management holding about 70%</p></div></div></div>
+<div class="w"><div class="two"><div><h3>Take-private premiums</h3><svg id="prem" style="margin-top:14px" role="img" aria-label="Premiums by deal"></svg><p class="s" style="margin-top:12px">Each premium uses the reference price in its own release, so the bars are close cousins rather than exact equals.</p></div>
+<div><h3>The rest of the desk</h3><p class="s">Growth rounds, add-ons and exits.</p><div class="lend" id="eqs"></div></div></div>
+<div class="tool"><form class="ctl" id="lt"><h3>Where does a buyout return come from?</h3><p class="s">A five-line LBO with made-up inputs. It ignores fees, uses the 26.5% Quebec corporate tax rate and sends all free cash to debt.</p>
+<label for="em">Entry multiple (EV/EBITDA)<output></output><input id="em" type="range" min="5" max="16" step=".5" value="10" data-u="|×"></label><label for="lv">Debt at entry<output></output><input id="lv" type="range" min="0" max="8" step=".25" value="5" data-u="|× EBITDA"></label><label for="gr">EBITDA growth<output></output><input id="gr" type="range" min="-5" max="20" step="1" value="7" data-u="|% a year"></label><label for="xm">Exit multiple<output></output><input id="xm" type="range" min="5" max="16" step=".5" value="10" data-u="|×"></label><label for="rt">Interest rate<output></output><input id="rt" type="range" min="4" max="13" step=".25" value="8.25" data-u="|%"></label><label for="yr">Holding period<output></output><input id="yr" type="range" min="3" max="8" step="1" value="5" data-u="| years"></label></form>
+<div><div class="out" id="lo" aria-live="polite"></div><svg id="lc" role="img" aria-label="Equity value bridge from entry to exit"></svg><p class="say" id="lw"></p></div></div></div></section>
 
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>Asset</th><th>Sector</th><th>Acquirer</th><th>Origin</th><th>Value</th><th>Structure</th><th>Date</th><th>Terms</th></tr></thead>
-        <tbody id="tb">
-{{ROWS}}
-        </tbody>
-      </table>
-      <div class="empty" id="empty" style="display:none">No transactions match these filters.</div>
-    </div>
-  </div>
-</section>
+<style>
+#filt{margin-bottom:18px;gap:10px 22px}#filt input,#filt select{height:44px;border:1px solid var(--line);border-radius:6px;padding:0 12px;background:#fff;color:var(--ink);font-size:16px}#q{flex:1 1 210px}
+table{border-collapse:collapse;width:100%}th{text-align:left;font-size:14.5px;color:var(--mute);font-weight:600;padding:8px 12px 8px 0;border-bottom:2px solid var(--ink)}td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}tbody tr{cursor:pointer}tbody tr:hover{background:#f3f6f8}td button{border:0;padding:0;min-height:0;background:none;font-size:16px;text-align:left;font-weight:700}td small{display:block}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}.num,td:nth-child(2){white-space:nowrap}
+@media(max-width:720px){thead{display:none}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:0}td:nth-child(2),td:nth-child(5){grid-column:1}td:nth-child(4){grid-row:1;grid-column:2;text-align:right}td:nth-child(4) small{display:none}td:nth-child(6){grid-column:2;text-align:right;grid-row:2}}
+dialog{border:0;padding:0;width:min(520px,100vw);max-width:none;height:100%;max-height:none;margin:0 0 0 auto;color:var(--ink);background:#fff}dialog::backdrop{background:#0c152480}dialog>div{padding:26px;display:grid;gap:16px;align-content:start}dialog dl{margin:0;display:grid;gap:12px}dialog dt{font-size:14.5px;color:var(--mute)}dialog dd{margin:0;font-weight:600}dialog dd small{display:block;font-weight:400}#dv{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+</style>
+<section id="deals"><div class="w"><div class="head"><h2>Every transaction</h2><p id="cnt" aria-live="polite"></p></div>
+<div class="row" id="filt"><div class="row" id="lanes" role="group" aria-label="Desk"></div><input id="q" type="search" placeholder="Search a company, bank or fund" aria-label="Search transactions"><select id="so" aria-label="Sort"><option value="d">Newest first</option><option value="v">Largest first</option></select></div>
+<table><thead><tr><th>Asset</th><th>Desk</th><th>Capital</th><th>Value</th><th>Structure</th><th>Date</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+<dialog id="dlg" aria-labelledby="dn"><div id="dbody"></div></dialog>
 
-<section id="pipeline">
-  <div class="wrap">
-    <div class="sec-head"><div class="docket">02</div><h2>Pipeline, not yet financed</h2></div>
-    <p class="sec-note">Quebec announces capacity years before it reaches financial close. That gap is public, it is written in French, and it is where the next decade of project finance mandates will come from.</p>
-    <div class="pipe">
-{{PIPELINE}}
-    </div>
-  </div>
-</section>
-
-<section id="changes">
-  <div class="wrap">
-    <div class="sec-head"><div class="docket">03</div><h2>Changes</h2></div>
-    <p class="sec-note">What moved in the database, and when. Showing the edits matters more than looking finished. Entries are added when a filing appears, and amended when a sealed figure is later disclosed.</p>
-    <div class="filters">
-      <div class="fgroup" role="group" aria-label="Filter change log by window">
-        <span class="flabel">Window</span>
-        <button class="chip" data-g="w" data-v="7" aria-pressed="true">7 days</button>
-        <button class="chip" data-g="w" data-v="30" aria-pressed="false">30 days</button>
-        <button class="chip" data-g="w" data-v="all" aria-pressed="false">All</button>
-      </div>
-    </div>
-    <div class="log" id="log">
-{{CHANGELOG}}
-      <div class="empty" id="logempty" style="display:none">Nothing changed in this window.</div>
-    </div>
-  </div>
-</section>
-
-<section id="method">
-  <div class="wrap">
-    <div class="sec-head"><div class="docket">04</div><h2>Method</h2></div>
-    <div class="cols">
-      <div>
-        <h3>What gets recorded</h3>
-        <p>Sponsor and sponsor type, asset and asset type, capacity, province, stage, offtake counterparty and tenor, rating, acquirer origin and capital source. Each field carries its own source and date, not one citation for the whole row.</p>
-        <h3>Collection</h3>
-        <p>A scan runs every weekday morning against Hydro-Québec's RSS feed and the newsrooms of Énergir, Boralex, La Caisse and Novacap. It flags candidates by keyword and files them in a queue. It never writes to the database.</p>
-        <p>Everything after that is manual. A person opens the release, reads it at the source, decides whether it belongs, fills the fields, and logs the change. Four sources cannot be automated at all: Innergex and the Canada Infrastructure Bank render their listings in script, SEDAR+ is session-gated and its terms bar automated access, and Régie de l'énergie dockets are French PDFs. Those stay a reading job.</p>
-        <p>The code is public at <a class="src" href="https://github.com/DavidRioux04/Quebec-capital-tracker" target="_blank" rel="noopener">github.com/DavidRioux04/Quebec-capital-tracker</a>, including the source registry and the scan schedule.</p>
-        <h3>The disclosure cliff, revised</h3>
-        <p>Privatization ends equity disclosure, not all disclosure. Innergex pruned its archive after the CDPQ take-private and the record of its own sale left its own site. Boralex did the opposite: it delisted on 17 August 2026 and in November published a C$600M note issue with coupons, tenors, a DBRS rating and the full syndicate. The difference is borrowing. An issuer that keeps selling rated paper keeps disclosing terms, so for assets that leave the exchange the credit side is the surviving window. This tracker captures the last public equity state of an asset and then follows its debt.</p>
-        <h3>What does not</h3>
-        <p>Per-developer PPA pricing, debt tranche margins, mezzanine terms and mid-market multiples are sealed or redacted in Quebec filings. They are marked confidential rather than estimated. Guessing at them would make the whole database less useful than admitting the limit.</p>
-      </div>
-      <div>
-        <h3>Confidence flags</h3>
-        <p><span class="flag f-disc">Disclosed</span> stated by a party or a regulator. <span class="flag f-est">Reported</span> from credible secondary press, not yet confirmed in a filing. <span class="flag f-conf">Confidential</span> exists but is sealed. <span class="flag f-unv">Unverified</span> carried from secondary reporting and not yet confirmed in a primary document. Shown so the gap stays visible.</p>
-        <h3>Primary sources</h3>
-        <ul class="src">
-          <li>Régie de l'énergie <span>dockets, decisions</span></li>
-          <li>Hydro-Québec <span>appels d'offres, Plan 2035</span></li>
-          <li>DBRS Morningstar <span>rating reports</span></li>
-          <li>SEDAR+ <span>issuer filings</span></li>
-          <li>Canada Infrastructure Bank <span>participations</span></li>
-          <li>BAPE <span>hearings, decrees</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="notes">
-  <div class="wrap">
-    <div class="sec-head"><div class="docket">05</div><h2>Notes</h2></div>
-    <p class="sec-note">Short pieces published when the data says something the consensus does not.</p>
-{{NOTES}}
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <strong>Quebec Capital Tracker</strong> — independent research. Compiled from public filings and regulatory dockets.<br>
-    Figures are as disclosed by issuers, acquirers and regulators. Sealed terms are marked as such and are not estimated.<br>
-    Not investment advice. Verify against primary sources before relying on anything here.<br>
-    David Rioux · Université Laval
-  </div>
-</footer>
-
-<script>
-(function(){
-  // nav
-  var links=document.querySelectorAll('#nav a');
-  links.forEach(function(a){
-    a.addEventListener('click',function(e){
-      e.preventDefault();
-      var t=document.getElementById(a.dataset.go);
-      if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
-    });
-  });
-  var secs=document.querySelectorAll('section');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(en){
-        if(en.isIntersecting){
-          links.forEach(function(l){l.classList.toggle('on',l.dataset.go===en.target.id)});
-        }
-      });
-    },{rootMargin:'-45% 0px -50% 0px'});
-    secs.forEach(function(s){io.observe(s)});
-  }
-
-  // table filters
-  var state={o:'all',p:'all',s:'all',w:'7'};
-  var rows=[].slice.call(document.querySelectorAll('#tb tr'));
-  var logrows=[].slice.call(document.querySelectorAll('.logrow'));
-  var count=document.getElementById('count');
-  var empty=document.getElementById('empty');
-  var logempty=document.getElementById('logempty');
-
-  function apply(){
-    var n=0;
-    rows.forEach(function(r){
-      var ok=(state.o==='all'||r.dataset.o===state.o)&&(state.p==='all'||r.dataset.p===state.p)&&(state.s==='all'||r.dataset.s===state.s);
-      r.style.display=ok?'':'none'; if(ok)n++;
-    });
-    count.textContent=n+' of '+rows.length+' transactions';
-    empty.style.display=n?'none':'block';
-
-    var m=0;
-    logrows.forEach(function(l){
-      var age=parseInt(l.dataset.age,10);
-      var ok=(state.w==='all')||(age<=parseInt(state.w,10));
-      l.style.display=ok?'':'flex'; l.style.display=ok?'flex':'none'; if(ok)m++;
-    });
-    logempty.style.display=m?'none':'block';
-  }
-
-  document.querySelectorAll('.chip').forEach(function(c){
-    c.addEventListener('click',function(){
-      var g=c.dataset.g;
-      document.querySelectorAll('.chip[data-g="'+g+'"]').forEach(function(x){x.setAttribute('aria-pressed','false')});
-      c.setAttribute('aria-pressed','true');
-      state[g]=c.dataset.v;
-      apply();
-    });
-  });
-  apply();
-})();
-</script>
-</body>
-</html>
+<style>
+#method{background:var(--ink);color:#fff}#method small,#method .s{color:#b9c4ce}#method a{color:#fff}.conf{display:flex;height:44px;border-radius:5px;overflow:hidden;margin:16px 0 14px;font-weight:700;color:var(--ink)}.conf span{display:grid;place-items:center;overflow:hidden}.note{border-bottom:1px solid var(--line)}.note summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:20px;line-height:1.3}.note summary small{display:block;font-weight:500;margin-bottom:3px}.note p{margin-bottom:14px}.log{display:grid;gap:14px;margin:16px 0 0;padding:0;list-style:none;font-size:15.5px}.log.x{max-height:460px;overflow:auto}.log small{display:block}
+</style>
+<section id="notes"><div class="w"><div class="head"><h2>Notes</h2><p>Short pieces, written when the data says something the coverage does not.</p></div><div id="nl"></div></div></section>
+<section id="method"><div class="w"><div class="two"><div class="head" style="align-content:start"><h2>A number without a source does not go in</h2><p>A scan checks five newsrooms every weekday and queues what it finds. From there a person reads each release, usually in French, fills in the fields and logs the change. The scan never publishes on its own.</p><p>Terms that are sealed, such as per-developer power prices, loan margins and mid-market multiples, are marked confidential. They are never estimated.</p>
+<p>The two models on this page use made-up inputs and are there to show the mechanics. Nothing here is investment advice.</p><p><a href="https://github.com/DavidRioux04/Quebec-capital-tracker">Code and data on GitHub</a></p><p class="s" id="pc"></p><p>David Rioux, Université Laval. <span id="built"></span></p></div>
+<div><h3>How firm the numbers are</h3><div class="conf" id="conf"></div><p class="s">Disclosed means stated by a party or a regulator. Confidential means the deal is confirmed and the price is not public. Reported means it comes from trade press.</p><h3 style="margin-top:34px">Latest changes</h3><ul class="log" id="log"></ul><button id="more" style="margin-top:16px">Show the full log</button></div></div></div></section>
+</main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script src="assets/app.js"></script>
+</body></html>

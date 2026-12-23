@@ -1,6 +1,61 @@
 [
   {
     "date": "2026-12-22",
+    "kind": "Corrected",
+    "text": "<b>Bell towers</b> was marked confidential. The 27 October 2026 release states the price: C$2.45B for 49.9%, valuing the company at about C$4.91B."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Corrected",
+    "text": "<b>Eddyfi</b> was marked confidential. Novacap's exit release gives US$1.45B."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Corrected",
+    "text": "<b>Des Neiges</b>. The pipeline said the financing was not disclosed. The South sector's C$960M loan was announced on 15 May 2025."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Resolved",
+    "text": "<b>Saint-Jérôme</b> is now sourced. It is a lease-to-own agreement announced on 11 April 2025, not a 2024 asset purchase. The purchase price is not public."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Added",
+    "text": "<b>Eight private loans</b>: Apuiat, Témiscouata II, Des Neiges Secteur sud, PPAW 1, Mesgi'g Ugju's'n 2, Forêt Domaniale, Saint-Paul-de-Montminy and the Fiera Capital debenture held by Fonds de solidarité FTQ."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Resolved",
+    "text": "<b>Boralex green bonds</b> closed on 16 November 2026, confirmed by counsel to the agents."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Resolved",
+    "text": "<b>GardaWorld recapitalization</b>. Moved from unverified to disclosed. The 5 March 2025 closing release values the business at C$14.0B, against C$13.5B at announcement on 28 October 2024. Crétier and management hold about 70%."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Added",
+    "text": "<b>Nuvei</b>. Enterprise value of about US$6.3B and the 56% premium to the unaffected close added from the 1 April 2024 release."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Added",
+    "text": "<b>Héroux-Devtek</b>. Premiums of 28% to last close and 47% to 90-day VWAP added from the 11 July 2024 release."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Added",
+    "text": "<b>Énergir Series 2025-1</b>. Coupon of 4.65%, maturity of 20 May 2055, issue price and provisional A ratings added from the 15 May 2025 release."
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Context",
+    "text": "Every transaction now sits in one of three desks: infrastructure, private credit or private equity. Public bonds stay in the credit desk as a pricing benchmark and are labelled as public."
+  },
+  {
+    "date": "2026-12-22",
     "kind": "Added",
     "text": "<b>Hydro-Québec green bond</b>. C$1.0B of series 0094 announced 14 December 2026, 4.05% maturing 16 December 2036, priced at 100.016 to yield 4.048%, closed 16 December. Its first corporate green issue. S&amp;P Global Ratings assessed the sustainable financing framework and gave the eligible project categories a Dark Green evaluation. Joint bookrunners BMO, National Bank and RBC; co-leads Casgrain, TD, CIBC and Scotia; co-managers Laurentian and Desjardins."
   },

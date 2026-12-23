@@ -2,7 +2,7 @@
   {
     "id": "hq-green-bond-2026-12",
     "asset": "Hydro-Québec green bond",
-    "asset_note": "Inaugural green issue · series 0094 · matures 16 Dec 2036",
+    "asset_note": "First green issue on the Canadian market · series 0094 · matures 16 Dec 2036",
     "acquirer": "BMO, NBF, RBC joint bookrunners",
     "acquirer_note": "Casgrain, TD, CIBC, Scotia co-leads · Laurentian and Desjardins co-managers",
     "origin": "qc",
@@ -18,7 +18,22 @@
     "source": "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-annonce-premiere-emission-obligations-vertes-marche-canadien.html",
     "retrieved": "2026-12-22",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 1000,
+    "ccy": "C",
+    "rates": [
+      {
+        "tenor": 10,
+        "rate": 4.048,
+        "basis": "yield",
+        "tag": "Hydro-Québec"
+      }
+    ],
+    "market": "public"
   },
   {
     "id": "hq-series-0093-2026-11",
@@ -39,7 +54,22 @@
     "source": "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-billets-moyen-terme-490-pourcent-echeant-fevrier-2067-marche-canadien0.html",
     "retrieved": "2026-12-22",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 500,
+    "ccy": "C",
+    "rates": [
+      {
+        "tenor": 40.2,
+        "rate": 5.006,
+        "basis": "yield",
+        "tag": "Hydro-Québec"
+      }
+    ],
+    "market": "public"
   },
   {
     "id": "hq-series-ju-2026-08",
@@ -60,7 +90,22 @@
     "source": "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-emission-obligations-echeant-fevrier-2065-marche-canadien13.html",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 500,
+    "ccy": "C",
+    "rates": [
+      {
+        "tenor": 38.5,
+        "rate": 4.9,
+        "basis": "yield",
+        "tag": "Hydro-Québec"
+      }
+    ],
+    "market": "public"
   },
   {
     "id": "boralex-brookfield-lacaisse",
@@ -81,7 +126,16 @@
     "source": "https://ca.boralex.com/fr/salle-de-presse/boralex-conclut-une-entente-definitive-en-vue-de-son-acquisition-par-brookfield-et",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "La Caisse",
+      "Brookfield"
+    ],
+    "amount": 9000,
+    "ccy": "C",
+    "premium": 31.8,
+    "premium_basis": "to unaffected close, 20 Mar 2026"
   },
   {
     "id": "boralex-green-bonds-2026",
@@ -96,13 +150,34 @@
     "structure": "Medium-term notes",
     "structure_note": "4.503% to 16 Nov 2031 · 5.173% to 16 Nov 2036 · BBB stable, Morningstar DBRS",
     "date": "13 Nov 2026",
-    "date_note": "Closing expected 16 Nov · no closing release published",
+    "date_note": "Closed 16 Nov",
     "year": "2026",
     "confidence": "disclosed",
     "source": "https://ca.boralex.com/fr/salle-de-presse/boralex-annonce-une-premiere-emission-dobligations-vertes-de-600-m-ca",
     "retrieved": "2026-11-18",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 600,
+    "ccy": "C",
+    "rates": [
+      {
+        "tenor": 5,
+        "rate": 4.503,
+        "basis": "coupon",
+        "tag": "Boralex, BBB"
+      },
+      {
+        "tenor": 10,
+        "rate": 5.173,
+        "basis": "coupon",
+        "tag": "Boralex, BBB"
+      }
+    ],
+    "market": "public"
   },
   {
     "id": "wocawson-partnership",
@@ -123,7 +198,11 @@
     "source": "https://nouvelles.hydroquebec.com/nouvelles/communiques/bas-saint-laurent/hydro-quebec-alliance-energie-innergex-officialisent-partenariat-developpement-eolien-zone-wocawson.html",
     "retrieved": "2026-12-22",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "Quebec operators"
+    ]
   },
   {
     "id": "cozey-lacaisse-2026",
@@ -144,28 +223,40 @@
     "source": "https://www.lacaisse.com/fr/actualites/communiques/caisse-reinvestit-30-m-cozey-accelerer-croissance-internationale",
     "retrieved": "2026-12-22",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "La Caisse"
+    ],
+    "amount": 30,
+    "ccy": "C"
   },
   {
     "id": "bell-towers-lacaisse",
-    "asset": "Bell tower infrastructure company",
-    "asset_note": "Cell tower portfolio carve-out",
+    "asset": "Bell towers (TowerCo)",
+    "asset_note": "More than 5,000 wireless sites across Canada",
     "acquirer": "La Caisse",
     "acquirer_note": "Partnership with BCE",
     "origin": "qc",
     "origin_label": "Quebec",
-    "value": "Not disclosed",
-    "value_note": "",
+    "value": "C$2.45B",
+    "value_note": "For 49.9% · values the tower company at about C$4.91B",
     "structure": "Minority stake",
-    "structure_note": "49.9% · deliberately below control",
+    "structure_note": "49.9% · Bell keeps 50.1% and leases the towers back",
     "date": "27 Oct 2026",
-    "date_note": "Announced",
+    "date_note": "Announced · expected to close in Q1 2027",
     "year": "2026",
-    "confidence": "confidential",
-    "source": "https://www.lacaisse.com/fr/actualites/communiques/bce-annonce-partenariat-caisse-qui-fera-lacquisition-dune-participation-499",
-    "retrieved": "2026-11-18",
+    "confidence": "disclosed",
+    "source": "https://www.lacaisse.com/en/news/pressreleases/bce-announces-partnership-caisse-which-will-acquire-499-stake-bell-wireless",
+    "retrieved": "2026-12-22",
     "sector": "digital",
-    "sector_label": "Digital infra"
+    "sector_label": "Digital infra",
+    "lane": "infra",
+    "funders": [
+      "La Caisse"
+    ],
+    "amount": 2450,
+    "ccy": "C"
   },
   {
     "id": "boralex-wind2-uk",
@@ -186,7 +277,11 @@
     "source": "https://ca.boralex.com/fr/salle-de-presse/boralex-accelere-son-expansion-au-royaume-uni-avec-lacquisition-de-wind2",
     "retrieved": "2026-11-18",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "Quebec operators"
+    ]
   },
   {
     "id": "boralex-six-nations-oxford",
@@ -207,7 +302,14 @@
     "source": "https://ca.boralex.com/fr/salle-de-presse/boralex-six-nations-Oxford-stockage-batterie",
     "retrieved": "2026-11-18",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 202,
+    "ccy": "C",
+    "market": "private"
   },
   {
     "id": "innergex-cdpq",
@@ -228,7 +330,15 @@
     "source": "https://www.lacaisse.com/en/news/pressreleases/innergex-enters-definitive-agreement-be-acquired-cdpq-1375-share",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "La Caisse"
+    ],
+    "amount": 10000,
+    "ccy": "C",
+    "premium": 58,
+    "premium_basis": "to last close"
   },
   {
     "id": "gardaworld-notes-tlb-2026",
@@ -249,7 +359,22 @@
     "source": "https://www.gardaworld.com/news/gardaworld-announces-closing-of-us200-million-additional-senior-notes-due-2032-and-us300-million-incremental-term-loans",
     "retrieved": "2026-08-11",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 500,
+    "ccy": "US",
+    "rates": [
+      {
+        "tenor": 6,
+        "rate": 8.25,
+        "basis": "coupon, US$",
+        "tag": "GardaWorld, US$"
+      }
+    ],
+    "market": "private"
   },
   {
     "id": "5c-brookfield-605m",
@@ -270,7 +395,14 @@
     "source": "https://5c.ai/news/5c-secures-more-than-usd-1-4-billion-to-power-north-americas-ai-infrastructure",
     "retrieved": "2026-08-11",
     "sector": "digital",
-    "sector_label": "Digital infra"
+    "sector_label": "Digital infra",
+    "lane": "credit",
+    "funders": [
+      "Brookfield"
+    ],
+    "amount": 605,
+    "ccy": "US",
+    "market": "private"
   },
   {
     "id": "a25-transurban-buyout",
@@ -291,7 +423,13 @@
     "source": "https://www.lacaisse.com/fr/actualites/communiques/caisse-achete-participation-restante-transurban-devenant-ainsi-lunique",
     "retrieved": "2026-08-10",
     "sector": "transport",
-    "sector_label": "Transport"
+    "sector_label": "Transport",
+    "lane": "infra",
+    "funders": [
+      "La Caisse"
+    ],
+    "amount": 280,
+    "ccy": "C"
   },
   {
     "id": "logistec-bluewolf",
@@ -306,13 +444,21 @@
     "structure": "Take-private",
     "structure_note": "61.2% premium to unaffected 20-day VWAP",
     "date": "16 Oct 2023",
-    "date_note": "Announced · closed 2024",
+    "date_note": "Announced · closed 9 Jan 2024",
     "year": "2023",
     "confidence": "disclosed",
     "source": "https://www.logistec.com/logistec-corporation-enters-into-definitive-agreement-to-be-acquired-by-blue-wolf-capital-partners/",
     "retrieved": "2026-08-10",
     "sector": "transport",
-    "sector_label": "Transport"
+    "sector_label": "Transport",
+    "lane": "infra",
+    "funders": [
+      "US buyers"
+    ],
+    "amount": 1200,
+    "ccy": "C",
+    "premium": 61.2,
+    "premium_basis": "to unaffected 20-day VWAP"
   },
   {
     "id": "estruxture-fengate",
@@ -333,28 +479,42 @@
     "source": "https://www.estruxture.com/press-releases/fengate-leads-transformative-1-8-billion-investment-to-amplify-estruxture-data-centers-hyperscale-growth",
     "retrieved": "2026-08-10",
     "sector": "digital",
-    "sector_label": "Digital infra"
+    "sector_label": "Digital infra",
+    "lane": "infra",
+    "funders": [
+      "Other funds"
+    ],
+    "amount": 1800,
+    "ccy": "C"
   },
   {
     "id": "boralex-sub-debt-2025",
     "asset": "Boralex subordinated debt",
     "asset_note": "Pre-buyout financing",
     "acquirer": "La Caisse and Fondaction",
-    "acquirer_note": "Both Quebec institutions",
+    "acquirer_note": "La Caisse C$200M · Fondaction C$50M",
     "origin": "qc",
     "origin_label": "Quebec",
     "value": "C$250M",
     "value_note": "",
     "structure": "Subordinated debt",
-    "structure_note": "",
+    "structure_note": "Unsecured · 8 years, to 27 Jun 2033 · principal repaid at maturity · rate not disclosed",
     "date": "7 Jul 2025",
     "date_note": "",
     "year": "2025",
     "confidence": "disclosed",
     "source": "https://ca.boralex.com/fr/salle-de-presse/la-caisse-et-fondaction-investissent-250-m-sous-forme-de-dette-subordonnee-dans",
-    "retrieved": "2026-08-10",
+    "retrieved": "2026-12-22",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "La Caisse",
+      "Other funds"
+    ],
+    "amount": 250,
+    "ccy": "C",
+    "market": "private"
   },
   {
     "id": "innergex-td-senior-facility",
@@ -375,7 +535,14 @@
     "source": "https://www.lacaisse.com/en/news/pressreleases/innergex-enters-definitive-agreement-be-acquired-cdpq-1375-share",
     "retrieved": "2026-08-11",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 1200,
+    "ccy": "C",
+    "market": "private"
   },
   {
     "id": "heroux-devtek-platinum",
@@ -386,17 +553,25 @@
     "origin": "us",
     "origin_label": "United States",
     "value": "~C$1.35B",
-    "value_note": "",
+    "value_note": "C$32.50 cash per share",
     "structure": "Take-private",
-    "structure_note": "",
+    "structure_note": "28% premium to last close · 47% to 90-day VWAP",
     "date": "11 Feb 2025",
     "date_note": "Court approval 16 Sep 2024",
     "year": "2025",
     "confidence": "disclosed",
     "source": "https://investisseurs.herouxdevtek.com/2025-02-11-HEROUX-DEVTEK-ANNONCE-LA-REALISATION-DE-LACQUISITION-PAR-PLATINUM-EQUITY",
-    "retrieved": "2026-08-10",
+    "retrieved": "2026-12-22",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "US buyers"
+    ],
+    "amount": 1350,
+    "ccy": "C",
+    "premium": 28,
+    "premium_basis": "to last close"
   },
   {
     "id": "nuvei-advent",
@@ -406,23 +581,33 @@
     "acquirer_note": "Fayer, Novacap and CDPQ roll over",
     "origin": "us",
     "origin_label": "US + QC",
-    "value": "US$34.00 per share",
-    "value_note": "",
+    "value": "~US$6.3B EV",
+    "value_note": "US$34.00 cash per share",
     "structure": "Take-private",
-    "structure_note": "",
+    "structure_note": "56% premium to unaffected close · 48% to 90-day VWAP",
     "date": "1 Apr 2024",
     "date_note": "",
     "year": "2024",
     "confidence": "disclosed",
-    "source": "https://novacapcorp.com/fr/news/nuvei-conclut-une-convention-de-transformation-en-societe-fermee-avec-advent-international/",
-    "retrieved": "2026-08-10",
+    "source": "https://nuvei.com/company/press-releases/nuvei-enters-into-agreement-to-be-taken-private-by-advent-international-alongside-existing-canadian-shareholders-philip-fayer-novacap-and-cdpq-at-a-price-of-us34-00-per-share/",
+    "retrieved": "2026-12-22",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "US buyers",
+      "La Caisse",
+      "Novacap"
+    ],
+    "amount": 6300,
+    "ccy": "US",
+    "premium": 56,
+    "premium_basis": "to unaffected close, 15 Mar 2024"
   },
   {
     "id": "energir-2025-1",
     "asset": "Énergir",
-    "asset_note": "Gas distribution · Series 2025-1",
+    "asset_note": "Gas distribution · Series 2025-1 · matures 20 May 2055",
     "acquirer": "Private placement",
     "acquirer_note": "First mortgage bonds",
     "origin": "qc",
@@ -430,15 +615,30 @@
     "value": "C$300M",
     "value_note": "",
     "structure": "Secured debt",
-    "structure_note": "",
+    "structure_note": "4.65% coupon · priced 99.887 · provisional A from S&P and DBRS",
     "date": "15 May 2025",
     "date_note": "",
     "year": "2025",
     "confidence": "disclosed",
     "source": "https://energir.com/fr/a-propos/medias/nouvelles/energir-placement-prive-obligations-2025-1",
-    "retrieved": "2026-08-10",
+    "retrieved": "2026-12-22",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 300,
+    "ccy": "C",
+    "rates": [
+      {
+        "tenor": 30,
+        "rate": 4.65,
+        "basis": "coupon",
+        "tag": "Énergir, A"
+      }
+    ],
+    "market": "private"
   },
   {
     "id": "energir-2023-1",
@@ -459,7 +659,14 @@
     "source": "https://energir.com/fr/a-propos/medias/nouvelles/placement-prive-obligations-premiere-hypotheque-serie-2023",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "credit",
+    "funders": [
+      "Bond and bank markets"
+    ],
+    "amount": 400,
+    "ccy": "C",
+    "market": "private"
   },
   {
     "id": "energir-2024-units",
@@ -480,7 +687,13 @@
     "source": "https://energir.com/fr/a-propos/medias/nouvelles/placement-privé-dobligations-de-première-hypothèque-série-2024",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "Quebec operators"
+    ],
+    "amount": 150,
+    "ccy": "C"
   },
   {
     "id": "energir-2023-units",
@@ -501,7 +714,13 @@
     "source": "https://energir.com/fr/a-propos/medias/nouvelles/placement-de-titre-de-participation-3910d",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "Quebec operators"
+    ],
+    "amount": 213,
+    "ccy": "C"
   },
   {
     "id": "5c-brookfield",
@@ -522,7 +741,15 @@
     "source": "https://5c.ai/news/5c-group-secures-835-million-of-capital-from-brookfield-and-deutsche-bank",
     "retrieved": "2026-08-10",
     "sector": "digital",
-    "sector_label": "Digital infra"
+    "sector_label": "Digital infra",
+    "lane": "credit",
+    "funders": [
+      "Brookfield",
+      "Bond and bank markets"
+    ],
+    "amount": 835,
+    "ccy": "US",
+    "market": "private"
   },
   {
     "id": "nesto-series-e",
@@ -543,7 +770,13 @@
     "source": "https://www.lacaisse.com/fr/actualites/communiques/nesto-obtient-302-millions-dollars-financement-serie-e-afin-daccelerer",
     "retrieved": "2026-08-10",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "La Caisse"
+    ],
+    "amount": 302,
+    "ccy": "C"
   },
   {
     "id": "hypertec-5c-merger",
@@ -564,7 +797,11 @@
     "source": "https://5c.ai/news/5c-group-formed-as-hypertec-cloud-acquires-5c-data-centers-creating-one-of-the-largest-ai-digital-infrastructure-providers-in-north-america",
     "retrieved": "2026-08-11",
     "sector": "digital",
-    "sector_label": "Digital infra"
+    "sector_label": "Digital infra",
+    "lane": "infra",
+    "funders": [
+      "Quebec operators"
+    ]
   },
   {
     "id": "apuiat-cod",
@@ -585,7 +822,11 @@
     "source": "https://ca.boralex.com/fr/salle-de-presse/mise-en-service-commerciale-du-parc-eolien-apuiat-debut-dune-nouvelle-ere",
     "retrieved": "2026-08-10",
     "sector": "energy",
-    "sector_label": "Energy"
+    "sector_label": "Energy",
+    "lane": "infra",
+    "funders": [
+      "Quebec operators"
+    ]
   },
   {
     "id": "rossi-aero-meloche",
@@ -606,7 +847,11 @@
     "source": "https://novacapcorp.com/fr/news/groupe-meloche-acquiert-groupe-rossi-aero-avec-le-soutien-de-novacap-et-dautres-partenaires/",
     "retrieved": "2026-08-10",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "Novacap"
+    ]
   },
   {
     "id": "intramodal-alliance",
@@ -627,7 +872,11 @@
     "source": "https://novacapcorp.com/fr/news/alliance-solution-group-sannonce-lacquisition-strategique-dintramodal/",
     "retrieved": "2026-08-10",
     "sector": "transport",
-    "sector_label": "Transport"
+    "sector_label": "Transport",
+    "lane": "equity",
+    "funders": [
+      "Novacap"
+    ]
   },
   {
     "id": "eddyfi-esab",
@@ -637,59 +886,367 @@
     "acquirer_note": "Novacap exit",
     "origin": "us",
     "origin_label": "United States",
-    "value": "Not disclosed",
-    "value_note": "",
+    "value": "US$1.45B",
+    "value_note": "About C$2.0B · roughly 18× the US$80M of EBITDA ESAB expects for 2026",
     "structure": "Trade sale",
     "structure_note": "Carve-out from Previan, Novacap's platform",
     "date": "2 Jun 2026",
-    "date_note": "",
+    "date_note": "Closed · signed 31 Jan 2026",
     "year": "2026",
-    "confidence": "confidential",
-    "source": "https://novacapcorp.com/fr/news/novacap-conclut-avec-succes-sa-sortie-deddyfi-technologies/",
-    "retrieved": "2026-08-10",
+    "confidence": "disclosed",
+    "source": "https://novacapcorp.com/news/novacap-completes-successful-exit-from-eddyfi-technologies/",
+    "retrieved": "2026-12-22",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "US buyers"
+    ],
+    "amount": 1450,
+    "ccy": "US"
   },
   {
     "id": "gardaworld-recap",
     "asset": "GardaWorld",
     "asset_note": "Security services",
-    "acquirer": "Founder-led consortium",
-    "acquirer_note": "Recapitalization",
+    "acquirer": "Stephan Crétier and management, with HPS",
+    "acquirer_note": "Management holds about 70% · HPS leads the minority group · BC Partners keeps a minority stake",
     "origin": "qc",
     "origin_label": "Quebec",
-    "value": "Value pending",
-    "value_note": "Not confirmed in a primary source",
+    "value": "C$14.0B",
+    "value_note": "Valuation at closing · C$13.5B when announced 28 Oct 2024",
     "structure": "Recapitalization",
     "structure_note": "",
-    "date": "Q1 2025",
-    "date_note": "",
+    "date": "5 Mar 2025",
+    "date_note": "Closed",
     "year": "2025",
-    "confidence": "unverified",
-    "source": "",
-    "retrieved": "2026-08-10",
+    "confidence": "disclosed",
+    "source": "https://newswire.ca/news-releases/gardaworld-announces-financial-closing-of-historic-c-14-billion-recapitalization-transaction-887529947.html",
+    "retrieved": "2026-12-22",
     "sector": "midmkt",
-    "sector_label": "Mid-market"
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "Quebec operators",
+      "Other funds"
+    ],
+    "amount": 14000,
+    "ccy": "C"
   },
   {
     "id": "saint-jerome-bitdigital",
     "asset": "Saint-Jérôme site",
-    "asset_note": "Compute / hosting",
+    "asset_note": "202,000 sq ft data centre · tenant is Cerebras",
     "acquirer": "Bit Digital",
     "acquirer_note": "HPC business since separated into WhiteFiber",
     "origin": "us",
     "origin_label": "United States",
-    "value": "Value pending",
-    "value_note": "Not confirmed in a primary source",
-    "structure": "Asset purchase",
-    "structure_note": "",
-    "date": "2024",
-    "date_note": "",
-    "year": "2024",
-    "confidence": "unverified",
-    "source": "",
-    "retrieved": "2026-08-10",
+    "value": "Not disclosed",
+    "value_note": "C$55M development budget",
+    "structure": "Lease-to-own",
+    "structure_note": "20-year lease with a fixed-price purchase option",
+    "date": "11 Apr 2025",
+    "date_note": "Announced",
+    "year": "2025",
+    "confidence": "confidential",
+    "source": "https://datacenterdynamics.com/en/news/bit-digital-acquires-site-for-third-montreal-data-center",
+    "retrieved": "2026-12-22",
     "sector": "digital",
-    "sector_label": "Digital infra"
+    "sector_label": "Digital infra",
+    "lane": "infra",
+    "funders": [
+      "US buyers"
+    ]
+  },
+  {
+    "id": "des-neiges-sud-loan",
+    "asset": "Des Neiges Secteur sud",
+    "asset_note": "400 MW wind · Boralex, Énergir and Hydro-Québec",
+    "acquirer": "Desjardins, administrative agent",
+    "acquirer_note": "Other lenders not named in the release",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$960M",
+    "value_note": "C$733M construction loan · C$170M bridge · C$57M guarantees",
+    "structure": "Project finance",
+    "structure_note": "Construction loan converts to a term loan when deliveries begin, scheduled for Q4 2026",
+    "date": "15 May 2025",
+    "date_note": "Announced",
+    "year": "2025",
+    "confidence": "disclosed",
+    "source": "https://ca.boralex.com/en/press-releases/la-societe-de-projet-bvh1-senc-announces-960-million-financing-des-neiges-secteur",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins"
+    ],
+    "wind": {
+      "mw": 400,
+      "lenders": [
+        "Desjardins"
+      ]
+    },
+    "amount": 960,
+    "ccy": "C"
+  },
+  {
+    "id": "ppaw1-loan",
+    "asset": "PPAW 1",
+    "asset_note": "350 MW wind · Invenergy and Alliance de l'énergie de l'Est",
+    "acquirer": "Desjardins, National Bank, CIBC, SMBC, KfW IPEX",
+    "acquirer_note": "Desjardins is administrative agent and a lead arranger",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$1.1B",
+    "value_note": "Total funding, including sponsor equity. The loan amount alone is not stated",
+    "structure": "Project finance",
+    "structure_note": "Structured under the Green Loan Principles",
+    "date": "30 May 2025",
+    "date_note": "Closed",
+    "year": "2025",
+    "confidence": "disclosed",
+    "source": "https://www.mccarthy.ca/en/experience/invenergy-and-alliance-de-l-energie-de-l-est-secure-c-1-1b-financing-for-the-pohenegamook-picard-saint-antonin-wolastokuk-1-ppaw-1-wind-project-in-eastern-quebec",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 350,
+      "lenders": [
+        "Desjardins",
+        "National Bank",
+        "CIBC",
+        "SMBC",
+        "KfW IPEX"
+      ]
+    },
+    "amount": 1100,
+    "ccy": "C"
+  },
+  {
+    "id": "mu2-loan",
+    "asset": "Mesgi'g Ugju's'n 2",
+    "asset_note": "102 MW wind · Innergex and the Mi'gmaq, 50-50",
+    "acquirer": "CIBC, Desjardins, National Bank",
+    "acquirer_note": "A further lender for the subordinated and equity loans is not named",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$323M",
+    "value_note": "C$163.9M green loan · C$41M bridge · C$10.2M letters of credit · C$92.5M subordinated · C$15.4M equity loan",
+    "structure": "Project finance",
+    "structure_note": "Senior, subordinated and equity loans in one package",
+    "date": "3 Jun 2025",
+    "date_note": "Date of publication",
+    "year": "2025",
+    "confidence": "reported",
+    "source": "https://sustainablebiz.ca/innergex-mmbc-closes-financing-for-quebec-wind-project",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 102,
+      "lenders": [
+        "Desjardins",
+        "National Bank",
+        "CIBC"
+      ]
+    },
+    "amount": 323,
+    "ccy": "C"
+  },
+  {
+    "id": "montminy-loan",
+    "asset": "Saint-Paul-de-Montminy",
+    "asset_note": "196 MW wind · Kruger, Potentia and Alliance de l'énergie de l'Est",
+    "acquirer": "Desjardins and KfW IPEX, leads",
+    "acquirer_note": "",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$521M",
+    "value_note": "",
+    "structure": "Project finance",
+    "structure_note": "Syndicated · commissioning planned for December 2027",
+    "date": "13 Aug 2026",
+    "date_note": "Secured",
+    "year": "2026",
+    "confidence": "disclosed",
+    "source": "https://www.osler.com/en/about-us/representative-work/alliance-de-lenergie-de-lest-s-e-c/",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 196,
+      "lenders": [
+        "Desjardins",
+        "KfW IPEX"
+      ]
+    },
+    "amount": 521,
+    "ccy": "C"
+  },
+  {
+    "id": "foret-domaniale-loan",
+    "asset": "Forêt Domaniale",
+    "asset_note": "185.6 MW wind · EDF and Alliance de l'énergie de l'Est",
+    "acquirer": "Desjardins, CIBC, KfW IPEX, National Bank, MUFG",
+    "acquirer_note": "Desjardins led and is administrative agent",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "Not disclosed",
+    "value_note": "",
+    "structure": "Project finance",
+    "structure_note": "Structured under the Green Loan Principles",
+    "date": "16 Apr 2026",
+    "date_note": "Date of publication",
+    "year": "2026",
+    "confidence": "confidential",
+    "source": "https://www.power-technology.com/?p=405905",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 185.6,
+      "lenders": [
+        "Desjardins",
+        "National Bank",
+        "CIBC",
+        "KfW IPEX",
+        "MUFG"
+      ]
+    }
+  },
+  {
+    "id": "apuiat-loan",
+    "asset": "Apuiat",
+    "asset_note": "200 MW wind · Boralex and the Innu communities",
+    "acquirer": "Desjardins, CaixaBank, DZ Bank, Korea Development Bank",
+    "acquirer_note": "Desjardins was sole bookrunner and agent",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$608M",
+    "value_note": "C$465.3M construction loan · C$142.7M short-term facilities",
+    "structure": "Project finance",
+    "structure_note": "Converts to a 25-year term loan",
+    "date": "8 Sep 2023",
+    "date_note": "Closed",
+    "year": "2023",
+    "confidence": "disclosed",
+    "source": "https://www.boralex.com/en/press-releases/boralex-and-innu-announce-closing-financing-over-600-million-apuiat-wind-farm-quebec",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 200,
+      "lenders": [
+        "Desjardins",
+        "CaixaBank",
+        "DZ Bank",
+        "KDB"
+      ]
+    },
+    "amount": 608,
+    "ccy": "C"
+  },
+  {
+    "id": "temiscouata-loan",
+    "asset": "Témiscouata II",
+    "asset_note": "52 MW wind · Boralex · operating since 2015",
+    "acquirer": "Desjardins",
+    "acquirer_note": "Sole lender and sole arranger",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$95M",
+    "value_note": "C$85M term loan · C$9.7M letters of credit",
+    "structure": "Refinancing",
+    "structure_note": "Term loan amortized over 11 years",
+    "date": "20 Aug 2024",
+    "date_note": "Closed",
+    "year": "2024",
+    "confidence": "disclosed",
+    "source": "https://ca.boralex.com/en/press-releases/boralex-announces-closing-95-million-financing-temiscouata-ii-wind-farm-quebec",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins"
+    ],
+    "wind": {
+      "mw": 52,
+      "lenders": [
+        "Desjardins"
+      ]
+    },
+    "amount": 95,
+    "ccy": "C"
+  },
+  {
+    "id": "fiera-ftq-debenture",
+    "asset": "Fiera Capital",
+    "asset_note": "Asset manager · Montreal",
+    "acquirer": "Fonds de solidarité FTQ",
+    "acquirer_note": "Sole buyer",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "C$100M",
+    "value_note": "Issued at par",
+    "structure": "Subordinated debenture",
+    "structure_note": "7.40% to 30 Apr 2031 · replaces a 6.00% debenture due June 2027 with the same lender",
+    "date": "4 May 2026",
+    "date_note": "Completed",
+    "year": "2026",
+    "confidence": "disclosed",
+    "source": "https://www.newswire.ca/news-releases/fiera-capital-announces-the-completion-of-a-100-million-debenture-refinancing-with-fonds-de-solidarite-ftq-887045345.html",
+    "retrieved": "2026-12-22",
+    "sector": "midmkt",
+    "sector_label": "Mid-market",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Other funds"
+    ],
+    "rates": [
+      {
+        "tenor": 5,
+        "rate": 7.4,
+        "basis": "coupon, subordinated",
+        "tag": "Fiera, subordinated"
+      }
+    ],
+    "amount": 100,
+    "ccy": "C"
   }
 ]

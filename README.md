@@ -61,6 +61,25 @@ python scripts/build.py
 open dist/index.html
 ```
 
+## The three desks
+
+Every transaction carries a `lane`, and the build stops if one is missing.
+
+| Lane | What goes in |
+|---|---|
+| `infra` | Ownership of infrastructure assets and platforms |
+| `credit` | Loans, notes and bonds. `market` is `private` or `public`; public bonds are kept as a pricing benchmark |
+| `equity` | Buyouts, growth rounds, add-ons and exits in operating companies |
+
+The charts read these optional fields, so fill them when the source states them:
+`amount` (millions, a number), `ccy` (`C` or `US`), `funders` (list of names),
+`wind` (`mw` and `lenders`, for project loans), `premium` with `premium_basis`, and `rates` (list of `tenor`, `rate`, `basis`, `tag`).
+
+The page itself is `template.html`, `assets/app.js` (charts, models, table) and
+four photos in `assets/`. Photo credits and licences sit at the top of the photo
+block in `app.js` and must stay on the page. The two models use made-up inputs and are
+teaching tools.
+
 ## Deploying
 
 **GitHub Pages** — push to `main`. The `deploy` workflow builds and publishes.
@@ -146,7 +165,13 @@ confidential rather than estimated.
   "year": "2026",
   "confidence": "disclosed",
   "source": "https://...",
-  "retrieved": "2026-08-10"
+  "retrieved": "2026-08-10",
+  "sector": "energy | digital | transport | midmkt",
+  "sector_label": "Energy",
+  "lane": "infra | credit | equity",
+  "funders": ["La Caisse"],
+  "amount": 1000,
+  "ccy": "C | US"
 }
 ```
 
