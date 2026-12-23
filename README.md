@@ -76,9 +76,12 @@ The charts read these optional fields, so fill them when the source states them:
 `wind` (`mw` and `lenders`, for project loans), `premium` with `premium_basis`, and `rates` (list of `tenor`, `rate`, `basis`, `tag`).
 
 The page itself is `template.html`, `assets/app.js` (charts, models, table) and
-four photos in `assets/`. Photo credits and licences sit at the top of the photo
+five photos in `assets/`. Photo credits and licences sit at the top of the photo
 block in `app.js` and must stay on the page. The two models use made-up inputs and are
 teaching tools.
+
+The map outline is `assets/geo.js`, built by `scripts/geo.mjs` from Natural Earth
+(public domain). A deal shows on the map when it has a `place` with `lat` and `lon`.
 
 ## Deploying
 

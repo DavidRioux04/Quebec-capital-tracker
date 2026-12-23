@@ -33,7 +33,13 @@
         "tag": "Hydro-Québec"
       }
     ],
-    "market": "public"
+    "market": "public",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "hq-series-0093-2026-11",
@@ -69,7 +75,13 @@
         "tag": "Hydro-Québec"
       }
     ],
-    "market": "public"
+    "market": "public",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "hq-series-ju-2026-08",
@@ -105,7 +117,13 @@
         "tag": "Hydro-Québec"
       }
     ],
-    "market": "public"
+    "market": "public",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "boralex-brookfield-lacaisse",
@@ -135,7 +153,13 @@
     "amount": 9000,
     "ccy": "C",
     "premium": 31.8,
-    "premium_basis": "to unaffected close, 20 Mar 2026"
+    "premium_basis": "to unaffected close, 20 Mar 2026",
+    "place": {
+      "name": "Kingsey Falls",
+      "lat": 45.85,
+      "lon": -72.07,
+      "kind": "head office"
+    }
   },
   {
     "id": "boralex-green-bonds-2026",
@@ -177,7 +201,13 @@
         "tag": "Boralex, BBB"
       }
     ],
-    "market": "public"
+    "market": "public",
+    "place": {
+      "name": "Kingsey Falls",
+      "lat": 45.85,
+      "lon": -72.07,
+      "kind": "head office"
+    }
   },
   {
     "id": "wocawson-partnership",
@@ -202,7 +232,13 @@
     "lane": "infra",
     "funders": [
       "Quebec operators"
-    ]
+    ],
+    "place": {
+      "name": "Kamouraska and Témiscouata",
+      "lat": 47.42,
+      "lon": -69.3,
+      "kind": "zone"
+    }
   },
   {
     "id": "cozey-lacaisse-2026",
@@ -229,7 +265,13 @@
       "La Caisse"
     ],
     "amount": 30,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "bell-towers-lacaisse",
@@ -256,7 +298,13 @@
       "La Caisse"
     ],
     "amount": 2450,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "boralex-wind2-uk",
@@ -338,7 +386,13 @@
     "amount": 10000,
     "ccy": "C",
     "premium": 58,
-    "premium_basis": "to last close"
+    "premium_basis": "to last close",
+    "place": {
+      "name": "Longueuil",
+      "lat": 45.53,
+      "lon": -73.51,
+      "kind": "head office"
+    }
   },
   {
     "id": "gardaworld-notes-tlb-2026",
@@ -374,7 +428,13 @@
         "tag": "GardaWorld, US$"
       }
     ],
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "5c-brookfield-605m",
@@ -402,7 +462,13 @@
     ],
     "amount": 605,
     "ccy": "US",
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "a25-transurban-buyout",
@@ -429,7 +495,13 @@
       "La Caisse"
     ],
     "amount": 280,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal and Laval",
+      "lat": 45.66,
+      "lon": -73.61,
+      "kind": "bridge"
+    }
   },
   {
     "id": "logistec-bluewolf",
@@ -458,7 +530,13 @@
     "amount": 1200,
     "ccy": "C",
     "premium": 61.2,
-    "premium_basis": "to unaffected 20-day VWAP"
+    "premium_basis": "to unaffected 20-day VWAP",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "estruxture-fengate",
@@ -485,7 +563,13 @@
       "Other funds"
     ],
     "amount": 1800,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "boralex-sub-debt-2025",
@@ -514,7 +598,13 @@
     ],
     "amount": 250,
     "ccy": "C",
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Kingsey Falls",
+      "lat": 45.85,
+      "lon": -72.07,
+      "kind": "head office"
+    }
   },
   {
     "id": "innergex-td-senior-facility",
@@ -542,7 +632,13 @@
     ],
     "amount": 1200,
     "ccy": "C",
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Longueuil",
+      "lat": 45.53,
+      "lon": -73.51,
+      "kind": "head office"
+    }
   },
   {
     "id": "heroux-devtek-platinum",
@@ -571,7 +667,13 @@
     "amount": 1350,
     "ccy": "C",
     "premium": 28,
-    "premium_basis": "to last close"
+    "premium_basis": "to last close",
+    "place": {
+      "name": "Longueuil",
+      "lat": 45.53,
+      "lon": -73.51,
+      "kind": "head office"
+    }
   },
   {
     "id": "nuvei-advent",
@@ -602,7 +704,13 @@
     "amount": 6300,
     "ccy": "US",
     "premium": 56,
-    "premium_basis": "to unaffected close, 15 Mar 2024"
+    "premium_basis": "to unaffected close, 15 Mar 2024",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "energir-2025-1",
@@ -638,7 +746,13 @@
         "tag": "Énergir, A"
       }
     ],
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "energir-2023-1",
@@ -666,7 +780,13 @@
     ],
     "amount": 400,
     "ccy": "C",
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "energir-2024-units",
@@ -693,7 +813,13 @@
       "Quebec operators"
     ],
     "amount": 150,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "energir-2023-units",
@@ -720,7 +846,13 @@
       "Quebec operators"
     ],
     "amount": 213,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "5c-brookfield",
@@ -749,7 +881,13 @@
     ],
     "amount": 835,
     "ccy": "US",
-    "market": "private"
+    "market": "private",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "nesto-series-e",
@@ -776,7 +914,13 @@
       "La Caisse"
     ],
     "amount": 302,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "hypertec-5c-merger",
@@ -801,7 +945,13 @@
     "lane": "infra",
     "funders": [
       "Quebec operators"
-    ]
+    ],
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "apuiat-cod",
@@ -826,7 +976,13 @@
     "lane": "infra",
     "funders": [
       "Quebec operators"
-    ]
+    ],
+    "place": {
+      "name": "Port-Cartier area",
+      "lat": 50.02,
+      "lon": -66.88,
+      "kind": "site"
+    }
   },
   {
     "id": "rossi-aero-meloche",
@@ -903,7 +1059,13 @@
       "US buyers"
     ],
     "amount": 1450,
-    "ccy": "US"
+    "ccy": "US",
+    "place": {
+      "name": "Québec",
+      "lat": 46.81,
+      "lon": -71.25,
+      "kind": "head office"
+    }
   },
   {
     "id": "gardaworld-recap",
@@ -931,7 +1093,13 @@
       "Other funds"
     ],
     "amount": 14000,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
   },
   {
     "id": "saint-jerome-bitdigital",
@@ -956,7 +1124,13 @@
     "lane": "infra",
     "funders": [
       "US buyers"
-    ]
+    ],
+    "place": {
+      "name": "Saint-Jérôme",
+      "lat": 45.78,
+      "lon": -74.0,
+      "kind": "site"
+    }
   },
   {
     "id": "des-neiges-sud-loan",
@@ -990,7 +1164,13 @@
       ]
     },
     "amount": 960,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "La Côte-de-Beaupré",
+      "lat": 47.3,
+      "lon": -70.85,
+      "kind": "site"
+    }
   },
   {
     "id": "ppaw1-loan",
@@ -1029,7 +1209,13 @@
       ]
     },
     "amount": 1100,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Saint-Antonin area",
+      "lat": 47.6,
+      "lon": -69.5,
+      "kind": "site"
+    }
   },
   {
     "id": "mu2-loan",
@@ -1066,7 +1252,13 @@
       ]
     },
     "amount": 323,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Rivière-Nouvelle, Gaspésie",
+      "lat": 48.27,
+      "lon": -66.76,
+      "kind": "site"
+    }
   },
   {
     "id": "montminy-loan",
@@ -1102,7 +1294,13 @@
       ]
     },
     "amount": 521,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Saint-Paul-de-Montminy",
+      "lat": 46.73,
+      "lon": -70.37,
+      "kind": "site"
+    }
   },
   {
     "id": "foret-domaniale-loan",
@@ -1139,6 +1337,12 @@
         "KfW IPEX",
         "MUFG"
       ]
+    },
+    "place": {
+      "name": "Cap-Saint-Ignace area",
+      "lat": 46.92,
+      "lon": -70.42,
+      "kind": "site"
     }
   },
   {
@@ -1177,7 +1381,13 @@
       ]
     },
     "amount": 608,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Port-Cartier area",
+      "lat": 50.02,
+      "lon": -66.88,
+      "kind": "site"
+    }
   },
   {
     "id": "temiscouata-loan",
@@ -1211,7 +1421,13 @@
       ]
     },
     "amount": 95,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Saint-Honoré-de-Témiscouata",
+      "lat": 47.68,
+      "lon": -69.15,
+      "kind": "site"
+    }
   },
   {
     "id": "fiera-ftq-debenture",
@@ -1247,6 +1463,97 @@
       }
     ],
     "amount": 100,
-    "ccy": "C"
+    "ccy": "C",
+    "place": {
+      "name": "Montréal",
+      "lat": 45.505,
+      "lon": -73.57,
+      "kind": "head office"
+    }
+  },
+  {
+    "id": "haute-chaudiere-loan",
+    "asset": "Haute-Chaudière",
+    "asset_note": "124 MW wind · EDF and the municipalities of the Granit region",
+    "acquirer": "National Bank, CIBC, Desjardins, KfW IPEX, Sumitomo Mitsui Trust",
+    "acquirer_note": "",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "Not disclosed",
+    "value_note": "",
+    "structure": "Project finance",
+    "structure_note": "Non-recourse construction and term loan · commissioning planned for early 2027",
+    "date": "4 Dec 2025",
+    "date_note": "Announced",
+    "year": "2025",
+    "confidence": "confidential",
+    "source": "https://www.businesswire.com/news/home/20251204215742/en/",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 124,
+      "lenders": [
+        "Desjardins",
+        "National Bank",
+        "CIBC",
+        "KfW IPEX",
+        "SMTB"
+      ]
+    },
+    "place": {
+      "name": "Lac-Mégantic area",
+      "lat": 45.6,
+      "lon": -70.8,
+      "kind": "site"
+    }
+  },
+  {
+    "id": "madawaska-loan",
+    "asset": "Madawaska",
+    "asset_note": "274 MW wind · EDF, Alliance de l'énergie de l'Est and Hydro-Québec",
+    "acquirer": "CIBC, National Bank, Desjardins, KfW IPEX",
+    "acquirer_note": "",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "Not disclosed",
+    "value_note": "",
+    "structure": "Project finance",
+    "structure_note": "30-year power contract with Hydro-Québec",
+    "date": "5 Mar 2026",
+    "date_note": "Announced",
+    "year": "2026",
+    "confidence": "confidential",
+    "source": "https://www.businesswire.com/news/home/20260305995304/en/",
+    "retrieved": "2026-12-22",
+    "sector": "energy",
+    "sector_label": "Energy",
+    "lane": "credit",
+    "market": "private",
+    "funders": [
+      "Desjardins",
+      "Bond and bank markets"
+    ],
+    "wind": {
+      "mw": 274,
+      "lenders": [
+        "Desjardins",
+        "National Bank",
+        "CIBC",
+        "KfW IPEX"
+      ]
+    },
+    "place": {
+      "name": "Dégelis",
+      "lat": 47.55,
+      "lon": -68.64,
+      "kind": "site"
+    }
   }
 ]
