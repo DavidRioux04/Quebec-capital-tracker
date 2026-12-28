@@ -1,5 +1,31 @@
 [
   {
+    "id": "fort-consilium-2026",
+    "asset": "Fort Assurances & Avantages sociaux",
+    "asset_note": "Insurance and benefits brokerage · founded in Montréal in 1927",
+    "acquirer": "Assurances Consilium",
+    "acquirer_note": "Novacap portfolio company · Novacap and Fonds de solidarité FTQ hold a majority",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "Not disclosed",
+    "value_note": "Combined annual premiums over C$300M",
+    "structure": "Merger",
+    "structure_note": "Combined firm keeps the Fort name · CEO Vincent Gaudreau",
+    "date": "19 Nov 2026",
+    "date_note": "",
+    "year": "2026",
+    "confidence": "confidential",
+    "source": "https://novacapcorp.com/fr/news/novacap-batit-des-chefs-de-file-canadiens-en-services-financiers/",
+    "retrieved": "2026-12-28",
+    "sector": "midmkt",
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "Novacap",
+      "Other funds"
+    ]
+  },
+  {
     "id": "aga-novacap-ftq-2026",
     "asset": "AGA assurances collectives",
     "asset_note": "Group benefits · offices in Montréal, Québec City and five cities outside Quebec",
