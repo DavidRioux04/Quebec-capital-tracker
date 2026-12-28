@@ -1,5 +1,31 @@
 [
   {
+    "id": "aga-novacap-ftq-2026",
+    "asset": "AGA assurances collectives",
+    "asset_note": "Group benefits · offices in Montréal, Québec City and five cities outside Quebec",
+    "acquirer": "Novacap and Fonds de solidarité FTQ",
+    "acquirer_note": "Buy TA Associates' stake · management stays a significant shareholder · Novacap's second time in, after 2020–2024",
+    "origin": "qc",
+    "origin_label": "Quebec",
+    "value": "Not disclosed",
+    "value_note": "",
+    "structure": "Secondary buyout",
+    "structure_note": "TA Associates exits after backing AGA since March 2024 · stake size not disclosed",
+    "date": "2 Nov 2026",
+    "date_note": "Announced",
+    "year": "2026",
+    "confidence": "confidential",
+    "source": "https://novacapcorp.com/fr/news/novacap-redevient-actionnaire-daga-assurances-collectives/",
+    "retrieved": "2026-12-28",
+    "sector": "midmkt",
+    "sector_label": "Mid-market",
+    "lane": "equity",
+    "funders": [
+      "Novacap",
+      "Other funds"
+    ]
+  },
+  {
     "id": "hq-green-bond-2026-12",
     "asset": "Hydro-Québec green bond",
     "asset_note": "First green issue on the Canadian market · series 0094 · matures 16 Dec 2036",
